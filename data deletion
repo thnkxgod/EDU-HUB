@@ -1,0 +1,51 @@
+# User Data Deletion Instructions — YT Video Generator
+
+**Effective Date:** December 18, 2026  
+**Application Name:** YT Video Generator  
+**Meta App ID:** 1155627134116435  
+**Contact Email:** [your-email@example.com]
+
+---
+
+## Overview
+
+YT Video Generator is a local video creation and social publishing application. All access tokens, account IDs (Facebook Page ID, Instagram Business Account ID), settings, and video job history are stored **locally on the user's own computer** (`127.0.0.1`) and are never stored on any central third-party server controlled by us.
+
+If you have connected your Facebook or Instagram account to YT Video Generator and wish to remove your connection and delete all associated data, follow the steps below.
+
+---
+
+## Step 1: Revoke App Access from Facebook / Meta
+
+1. Log in to your Facebook account.
+2. Go to **Settings & Privacy** → **Settings**.
+3. In the left menu, open **Security and Login** (or **Account Settings**) → **Business Integrations** (or **Apps and Websites**).
+4. Locate **YT Video Generator** (App ID: `1155627134116435`) in the list of active apps/integrations.
+5. Click **Remove** next to the app.
+6. Confirm removal (and select the checkbox to delete any data/posts managed by the app, if prompted).
+
+Once removed, Meta immediately revokes all OAuth tokens and the application can no longer access your Facebook Page, Instagram Business Account, or insights.
+
+---
+
+## Step 2: Delete Locally Stored Credentials and Video Data
+
+Because YT Video Generator stores credentials and job metadata locally on your machine:
+
+1. Open YT Video Generator in your browser (`http://127.0.0.1:5050`).
+2. Go to **Settings → API keys**.
+3. Expand **Facebook Page (upload)** and **Instagram (upload)** and click **Remove** on each saved key.
+4. Go to the **Videos** tab and delete any generated video jobs you no longer want to keep.
+5. *(Optional)* To erase everything permanently from disk, delete the local `data/` folder inside your `yt-video-generator` project directory (which removes `settings.json`, `factory.db`, `logs.jsonl`, and `jobs/`).
+
+---
+
+## Step 3: Request Confirmation or Assistance
+
+If you need assistance verifying that your data has been removed or have any questions about data deletion:
+
+- **Email:** [your-email@example.com]
+- **Subject:** `Data Deletion Request - YT Video Generator`
+- **Include:** Your Facebook Page name / Instagram username (do **not** send your password or private access tokens).
+
+We will acknowledge and process any support request within **48 hours**.
