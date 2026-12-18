@@ -1,0 +1,113 @@
+# Privacy Policy for YT Video Generator (Meta / Instagram Integration)
+
+**Effective Date:** December 18, 2026  
+**Last Updated:** December 18, 2026  
+**Application Name:** YT Video Generator  
+**Contact Email:** [your-email@example.com]
+
+---
+
+## 1. Introduction
+
+YT Video Generator ("the Application", "we", "our", or "us") is a local video creation and publishing tool designed to help creators produce short-form and long-form videos and publish them to their authorized social media accounts, including Facebook Pages, Instagram Business/Creator accounts, and YouTube channels.
+
+We respect your privacy and are committed to protecting any information processed through our Application in accordance with the Meta Platform Terms, Developer Policies, and applicable data protection laws. This Privacy Policy explains what information is accessed, how it is used, how it is stored, and how you can revoke access or delete your data at any time.
+
+---
+
+## 2. Information We Access and Collect
+
+When you connect your Facebook Page or Instagram Business Account to the Application via Meta's official OAuth / Graph API, we only access the minimum data authorized by the permissions you grant:
+
+1. **Account & Profile Identifiers**
+   - Your basic public profile name and user ID (via `public_profile`).
+   - Your authorized Facebook Page ID, Page name, and linked Instagram Business/Creator Account ID and username (via `pages_show_list` and `instagram_basic`).
+
+2. **Authentication Credentials**
+   - OAuth access tokens (User Access Tokens and Page Access Tokens) required to authenticate requests to the Meta Graph API (`graph.facebook.com` and `rupload.facebook.com`).
+
+3. **Content & Publishing Metadata**
+   - Video files, thumbnails, titles, captions, descriptions, tags, and media container IDs that you explicitly choose to upload or publish to your Facebook Page or Instagram account (via `pages_manage_posts` and `instagram_content_publish`).
+
+4. **Engagement & Insights Data (Read-Only)**
+   - Basic Page engagement and insights metrics (via `pages_read_engagement`, `pages_read_user_content`, and `read_insights`) solely to display post status and performance to you inside your own Application dashboard.
+
+We do **not** collect sensitive personal information, private messages, passwords, payment card details, or data from accounts you have not explicitly connected.
+
+---
+
+## 3. How We Use Your Information
+
+The information accessed by the Application is used strictly to provide the core functionality you request:
+
+- **Authenticating** your connected Facebook Page and Instagram Business/Creator account with Meta's Graph API.
+- **Uploading and publishing** videos, Reels, captions, and metadata that you initiate from your local workspace.
+- **Checking upload/processing status** and retrieving published video permalinks for your records.
+- **Displaying basic insights or post performance** within your local Application interface.
+
+We do **not** use your Facebook or Instagram data for advertising, profiling, automated mass messaging, scraping, or training machine learning models.
+
+---
+
+## 4. Data Storage, Hosting, and Security
+
+- **Local-First Storage:** YT Video Generator runs locally on your own computer (`127.0.0.1`). Your OAuth tokens, Page IDs, Instagram Account IDs, generated videos, and job history are stored locally on your machine (for example, in local configuration and database files) and are **not** transmitted to any external third-party database controlled by us.
+- **Transport Security:** All communications with Meta APIs (`graph.facebook.com`, `rupload.facebook.com`) occur over encrypted HTTPS/TLS connections.
+- **Token Protection:** Access tokens are masked in the Application's user interface and are never exposed publicly.
+
+---
+
+## 5. Data Sharing and Third-Party Services
+
+We do **not** sell, rent, trade, or transfer your Meta, Facebook, or Instagram data to third parties.
+
+Data is transmitted only to the official APIs required to execute actions you explicitly trigger:
+- **Meta Platforms, Inc. (Facebook Graph API & Instagram Graph API):** To publish videos/Reels and check upload status on your authorized accounts.
+- **Other Platforms You Explicitly Connect (e.g., YouTube Data API v3):** Only if you separately authorize and trigger an upload to those platforms; Facebook/Instagram tokens are never shared with other platforms.
+
+---
+
+## 6. Data Retention
+
+We retain your OAuth tokens and local publishing logs only for as long as you keep your account connected in the Application on your computer, or until you revoke permissions or delete the credentials from the Application settings.
+
+---
+
+## 7. How to Revoke Access & Request Data Deletion
+
+You remain in full control of your data at all times. Because all credentials and logs are stored locally on your device, you can delete your data immediately using either of the following methods:
+
+### Method A: Revoke Permissions Directly in Facebook / Meta
+1. Go to your Facebook account **Settings & Privacy** → **Settings**.
+2. Open **Security and Login** → **Business Integrations** (or **Apps and Websites**).
+3. Find **YT Video Generator** (App ID: `1155627134116435` or your configured app name) and click **Remove**.
+4. Optionally check the option to delete all data associated with the app.
+
+### Method B: Remove Data from the Application
+1. Open the Application (**Settings → API keys**), click **Remove** next to your Facebook and Instagram credentials, and delete any saved video jobs from the **Videos** tab.
+2. You may also delete your local `data/` directory to permanently erase all stored tokens, settings, and job logs.
+
+### Method C: Contact for Deletion Assistance
+If you need help or have any data deletion request, email **[your-email@example.com]** with the subject line `"Data Deletion Request - YT Video Generator"` and your Facebook/Instagram account name. We will respond and assist within 48 hours.
+
+---
+
+## 8. Children's Privacy
+
+This Application is not intended for use by individuals under the age of 13 (or the applicable age of digital consent in your jurisdiction). We do not knowingly collect personal information from children.
+
+---
+
+## 9. Changes to This Privacy Policy
+
+We may update this Privacy Policy from time to time to reflect changes in Meta Platform requirements or Application features. Any updates will be posted on this page with an updated "Last Updated" date.
+
+---
+
+## 10. Contact Us
+
+If you have questions, concerns, or requests regarding this Privacy Policy or how your data is handled, please contact:
+
+- **Name / Operator:** [Your Name or Channel Name, e.g., Curiouswithwhy]
+- **Email:** [your-email@example.com]
+- **Website / Repository:** [https://github.com/your-username/your-repo]
